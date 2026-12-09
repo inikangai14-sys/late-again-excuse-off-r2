@@ -1,27 +1,33 @@
-"""Late Again: The One-Line Excuse-Off (round 2 resubmit).
+"""Late Again: The One-Line Excuse-Off (round 2 resubmit, reviser push).
 
 Writes a single line to <output>/entry.txt: the funniest one-line excuse
-for arriving late. The line was picked from ten fresh candidates drafted
-in this session and self-judged against the bounty's own criteria (real
-laugh on first read, plausible as something a person walking in late
-could actually say, fresh wording, lands fast in one short sentence).
+for arriving late. The line was picked from three fresh push candidates
+drafted in the reviser session, after the round 2 jury (9 Dec 2026
+~20:45 WIB) gave the previous final a PERLU PUSH LAGI verdict: it won
+13/13 duels but only by a hair (margin 1) against the two strongest
+challengers, and in both duels the challenger had the bigger first laugh
+(K2) — the final only won on plausibility (K3). The push target: win
+vs both challengers with margin >= 2, winning K2 directly.
 
-Final line (74 characters):
-    I woke up early for once, then celebrated by going straight back to sleep.
+Final line (70 characters):
+    I woke up early for once, then promoted myself straight back to sleep.
 
-Why it wins: a reversal that lands instantly — woke up early, then went
-straight back to sleep — with "celebrated" as the sharp turn word. No
-stock alarm/traffic/bus/bed domain, no half-second of parsing, and the
-confession ("celebrated") is relatable: everyone has rewarded an early
-wake-up by cancelling it. It beats the round 1 line (its "shift" callback
-needed a beat to parse, and the alarm domain is the most stocked in the
-field), the funeral-processon line (funeral humour can misfire, and it
-runs two clauses), and the neighbour's bed line (same confession energy,
-but ours is shorter, fresher, and the laugh arrives in the first clause).
+Why it wins: keeps the round 2 reversal skeleton (woke up early, then
+went straight back to sleep) but sharpens the turn word from
+"celebrated" to "promoted myself" — a work word with a double meaning
+(career promotion vs being sent back to sleep), so the laugh lands
+instantly at the turn and the closing callback ("straight back to
+sleep") completes the reversal. No stock alarm/traffic/bus/bed domain,
+no funeral/death humour, one clause, 70 characters. It beats the
+"tiny landlord" dog line and the funeral line head-to-head on K2
+directly (see self-judge below), not by a K3 rescue.
 
 Self-judge (K1-K5, percent; K3 already calibrated -5 for excuse jokes):
-final 96/92/88/94/95. Pairwise: beats R1 line (margin 4), beats the
-funeral line (margin 3), beats the neighbour's bed line (margin 3).
+final 95/88/88/88/90 = 90. Pairwise: beats V3 "tiny landlord"
+(margin 2, K2 won directly + K3 gap), beats the funeral line
+(margin 2, K2 won directly + K3/K5 gaps), beats the old final
+(margin 3, K2), beats the round 1 line (margin 3), beats the
+neighbour's bed line (margin 3).
 
 The kit driver hands the directories over as MAKEFUN_INPUT_DIR and
 MAKEFUN_OUTPUT_DIR; without them the program falls back to /input and
@@ -30,11 +36,17 @@ MAKEFUN_OUTPUT_DIR; without them the program falls back to /input and
 
 import os
 
-# The winning excuse, chosen from ten fresh candidates (see CANDIDATES).
-FINAL_LINE = "I woke up early for once, then celebrated by going straight back to sleep."
+# The winning excuse, chosen from three fresh push candidates (see CANDIDATES).
+FINAL_LINE = "I woke up early for once, then promoted myself straight back to sleep."
 
-# Every candidate drafted fresh in this session, with its length.
+# Every candidate drafted fresh in the reviser session, with the round 2
+# set kept below for reference. Push candidates C1-C3 all keep the round 2
+# reversal skeleton and sharpen the turn word / add one living image.
 CANDIDATES = [
+    "I woke up early for once, then promoted myself straight back to sleep.",
+    "I woke up early for once, then threw myself a parade back to sleep.",
+    "I woke up early for once, then awarded myself a nap for the effort.",
+    # Round 2 set (builder session), kept for reference:
     "I woke up early for once, then celebrated by going straight back to sleep.",
     "I found my keys in ten seconds, then spent twenty minutes looking for the shoes I was wearing.",
     "My dog hid my keys, then sat on them like a tiny landlord collecting rent.",

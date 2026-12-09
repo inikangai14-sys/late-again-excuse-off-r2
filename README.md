@@ -9,13 +9,16 @@ A one-line excuse for arriving late, written for make.fun's
 resubmit: the round 1 line ranked 1311/2327, so ten fresh candidates were
 drafted in-session and self-judged against the bounty's own criteria
 (real laugh on first read, plausible as something a person walking in
-late could actually say, fresh twist, lands fast). The winner is a
-reversal that lands instantly — woke up early, then went straight back
-to sleep — with "celebrated" as the sharp turn word:
+late could actually say, fresh twist, lands fast). The round 2 jury then
+gave that line a PERLU PUSH LAGI verdict — it won its duels only by a
+hair against the two strongest challengers, whose first laugh was bigger
+— so a reviser push sharpened the turn word from "celebrated" to
+"promoted myself", a work word with a double meaning (career promotion
+vs being sent back to sleep):
 
-> I woke up early for once, then celebrated by going straight back to sleep.
+> I woke up early for once, then promoted myself straight back to sleep.
 
-74 characters, one sentence, Python standard library only.
+70 characters, one sentence, Python standard library only.
 
 ## Run it
 
